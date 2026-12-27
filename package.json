@@ -1,0 +1,25 @@
+{
+  "name": "aggregetsu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal finance planning/analysis application connected to Plaid to aggregate data from different sources.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.31.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.31.0",
+  "type": "module",
+  "devDependencies": {
+    "nx": "24.2.1"
+  }
+}
