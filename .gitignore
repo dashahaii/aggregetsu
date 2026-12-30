@@ -23,3 +23,9 @@ __pycache__/
 .terraform/
 *.tfstate
 *.tfstate.*
+
+**/out-tsc/
+
+vite.config.*.timestamp*
+vitest.config.*.timestamp*
+.vitest

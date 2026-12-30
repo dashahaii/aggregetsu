@@ -25,26 +25,25 @@ Plaid is the planned primary financial data provider.
 
 ## System Components
 
-### Frontend
+### Frontend Architecture
 
-Location: `apps/web/`
+Aggregetsu uses React 19 and TypeScript.
 
-Technology:
-- Vue 3
-- TypeScript
-- Vite
-- Pinia
-- Vue Router
+The frontend is managed through Nx and uses Vite
+for development and production builds.
 
-Responsibilities:
-- User interface
-- Authentication flows
-- Financial account management
-- Transaction exploration
-- Financial dashboards
-- Analytics visualization
+React Router 7 handles application routing with
+server-side rendering disabled.
 
-The frontend communicates with the backend through REST APIs.
+Zustand manages lightweight client-side state.
+
+Vitest and React Testing Library provide frontend
+testing capabilities.
+
+The frontend communicates with the planned
+Python/FastAPI backend through HTTP APIs.
+
+Frontend application: apps/web/
 
 ### Backend API
 
